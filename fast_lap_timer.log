@@ -1,0 +1,1060 @@
+[INFO] [1796637952.872483086] [lap_timer]: Lap timer started (target=10 clean laps, max_lap_time=180.0s).
+[INFO] [1796637952.873112546] [lap_timer]: Start point recorded: x=-10.75, y=-16.68
+[INFO] [1796637981.726424178] [lap_timer]: CLEAN LAP 1/10 | Sim Time: 109.64 s (Real: 28.85 s @ 3.8x) | Fastest: 109.64 s
+[INFO] [1796638007.502322876] [lap_timer]: CLEAN LAP 2/10 | Sim Time: 97.95 s (Real: 25.78 s @ 3.8x) | Fastest: 97.95 s
+[INFO] [1796638032.882148908] [lap_timer]: CLEAN LAP 3/10 | Sim Time: 96.44 s (Real: 25.38 s @ 3.8x) | Fastest: 96.44 s
+[INFO] [1796638058.892275338] [lap_timer]: CLEAN LAP 4/10 | Sim Time: 98.84 s (Real: 26.01 s @ 3.8x) | Fastest: 96.44 s
+[INFO] [1796638084.361910246] [lap_timer]: CLEAN LAP 5/10 | Sim Time: 96.78 s (Real: 25.47 s @ 3.8x) | Fastest: 96.44 s
+[INFO] [1796638110.311940903] [lap_timer]: CLEAN LAP 6/10 | Sim Time: 98.61 s (Real: 25.95 s @ 3.8x) | Fastest: 96.44 s
+[INFO] [1796638135.632045627] [lap_timer]: CLEAN LAP 7/10 | Sim Time: 96.22 s (Real: 25.32 s @ 3.8x) | Fastest: 96.22 s
+[INFO] [1796638161.107868393] [lap_timer]: CLEAN LAP 8/10 | Sim Time: 96.81 s (Real: 25.48 s @ 3.8x) | Fastest: 96.22 s
+[INFO] [1796638188.150203973] [lap_timer]: CLEAN LAP 9/10 | Sim Time: 102.76 s (Real: 27.04 s @ 3.8x) | Fastest: 96.22 s
+[INFO] [1796638213.932115454] [lap_timer]: CLEAN LAP 10/10 | Sim Time: 97.97 s (Real: 25.78 s @ 3.8x) | Fastest: 96.22 s
+[INFO] [1796638213.932455381] [lap_timer]: SUCCESS: 10 consecutive laps completed without a detected collision! Fastest lap: 96.22 seconds.
+[ERROR] [1796638644.399200169] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796638644.401928645] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796638644.402602904] [lap_timer]: Start point recorded: x=-53.26, y=-39.78
+[ERROR] [1796638647.596372284] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796638647.646261449] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796638647.647783334] [lap_timer]: Start point recorded: x=-64.89, y=-34.74
+[INFO] [1796638673.040354945] [lap_timer]: CLEAN LAP 1/10 | Sim Time: 96.49 s (Real: 25.39 s @ 3.8x) | Fastest: 96.49 s
+[INFO] [1796638698.486432176] [lap_timer]: CLEAN LAP 2/10 | Sim Time: 96.70 s (Real: 25.45 s @ 3.8x) | Fastest: 96.49 s
+[INFO] [1796638724.249891926] [lap_timer]: CLEAN LAP 3/10 | Sim Time: 97.90 s (Real: 25.76 s @ 3.8x) | Fastest: 96.49 s
+[INFO] [1796638749.930410130] [lap_timer]: CLEAN LAP 4/10 | Sim Time: 97.59 s (Real: 25.68 s @ 3.8x) | Fastest: 96.49 s
+[INFO] [1796638775.867855689] [lap_timer]: CLEAN LAP 5/10 | Sim Time: 98.56 s (Real: 25.94 s @ 3.8x) | Fastest: 96.49 s
+[INFO] [1796638804.128298839] [lap_timer]: CLEAN LAP 6/10 | Sim Time: 107.39 s (Real: 28.26 s @ 3.8x) | Fastest: 96.49 s
+[INFO] [1796638830.120565550] [lap_timer]: CLEAN LAP 7/10 | Sim Time: 98.77 s (Real: 25.99 s @ 3.8x) | Fastest: 96.49 s
+[INFO] [1796638855.596099247] [lap_timer]: CLEAN LAP 8/10 | Sim Time: 96.81 s (Real: 25.48 s @ 3.8x) | Fastest: 96.49 s
+[INFO] [1796638882.433823170] [lap_timer]: CLEAN LAP 9/10 | Sim Time: 101.98 s (Real: 26.84 s @ 3.8x) | Fastest: 96.49 s
+[INFO] [1796638908.120235345] [lap_timer]: CLEAN LAP 10/10 | Sim Time: 97.61 s (Real: 25.69 s @ 3.8x) | Fastest: 96.49 s
+[INFO] [1796638908.134347107] [lap_timer]: SUCCESS: 10 consecutive laps completed without a detected collision! Fastest lap: 96.49 seconds.
+[ERROR] [1796639352.572394374] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639352.575184968] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639352.575896543] [lap_timer]: Start point recorded: x=-65.17, y=-33.09
+[INFO] [1796639378.201881769] [lap_timer]: CLEAN LAP 1/10 | Sim Time: 97.38 s (Real: 25.63 s @ 3.8x) | Fastest: 97.38 s
+[INFO] [1796639404.278344685] [lap_timer]: CLEAN LAP 2/10 | Sim Time: 99.09 s (Real: 26.08 s @ 3.8x) | Fastest: 97.38 s
+[INFO] [1796639430.078084662] [lap_timer]: CLEAN LAP 3/10 | Sim Time: 98.04 s (Real: 25.80 s @ 3.8x) | Fastest: 97.38 s
+[INFO] [1796639455.884290947] [lap_timer]: CLEAN LAP 4/10 | Sim Time: 98.06 s (Real: 25.81 s @ 3.8x) | Fastest: 97.38 s
+[INFO] [1796639482.038454290] [lap_timer]: CLEAN LAP 5/10 | Sim Time: 99.39 s (Real: 26.15 s @ 3.8x) | Fastest: 97.38 s
+[INFO] [1796639507.580355712] [lap_timer]: CLEAN LAP 6/10 | Sim Time: 97.06 s (Real: 25.54 s @ 3.8x) | Fastest: 97.06 s
+[INFO] [1796639533.356247133] [lap_timer]: CLEAN LAP 7/10 | Sim Time: 97.95 s (Real: 25.78 s @ 3.8x) | Fastest: 97.06 s
+[ERROR] [1796639539.630433860] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639539.677715592] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639539.680807237] [lap_timer]: Start point recorded: x=-33.40, y=-32.39
+[INFO] [1796639565.383913896] [lap_timer]: CLEAN LAP 1/10 | Sim Time: 97.67 s (Real: 25.70 s @ 3.8x) | Fastest: 97.67 s
+[INFO] [1796639591.171884677] [lap_timer]: CLEAN LAP 2/10 | Sim Time: 97.99 s (Real: 25.79 s @ 3.8x) | Fastest: 97.67 s
+[INFO] [1796639617.019996562] [lap_timer]: CLEAN LAP 3/10 | Sim Time: 98.22 s (Real: 25.85 s @ 3.8x) | Fastest: 97.67 s
+[INFO] [1796639642.399830389] [lap_timer]: CLEAN LAP 4/10 | Sim Time: 96.44 s (Real: 25.38 s @ 3.8x) | Fastest: 96.44 s
+[ERROR] [1796639648.154143927] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639648.173009906] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639648.178143555] [lap_timer]: Start point recorded: x=-13.30, y=21.84
+[INFO] [1796639674.091892672] [lap_timer]: CLEAN LAP 1/10 | Sim Time: 98.47 s (Real: 25.91 s @ 3.8x) | Fastest: 98.47 s
+[ERROR] [1796639695.480664607] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639695.623091954] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639695.626408197] [lap_timer]: Start point recorded: x=-40.07, y=-24.81
+[INFO] [1796639721.252184401] [lap_timer]: CLEAN LAP 1/10 | Sim Time: 97.38 s (Real: 25.63 s @ 3.8x) | Fastest: 97.38 s
+[INFO] [1796639747.477839454] [lap_timer]: CLEAN LAP 2/10 | Sim Time: 99.66 s (Real: 26.23 s @ 3.8x) | Fastest: 97.38 s
+[ERROR] [1796639758.303674075] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.306352563] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.307800028] [lap_timer]: Start point recorded: x=4.05, y=5.20
+[ERROR] [1796639758.314804647] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.316806243] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.320040987] [lap_timer]: Start point recorded: x=4.05, y=5.20
+[ERROR] [1796639758.329958926] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.332861763] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.338581036] [lap_timer]: Start point recorded: x=4.06, y=5.20
+[ERROR] [1796639758.340485768] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.343073053] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.343866292] [lap_timer]: Start point recorded: x=4.06, y=5.20
+[ERROR] [1796639758.351158911] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.353701653] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.355875927] [lap_timer]: Start point recorded: x=4.06, y=5.20
+[ERROR] [1796639758.369582427] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.371981040] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.373882435] [lap_timer]: Start point recorded: x=4.08, y=5.20
+[ERROR] [1796639758.379962576] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.385264251] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.385803772] [lap_timer]: Start point recorded: x=4.08, y=5.20
+[ERROR] [1796639758.395814576] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.398922731] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.404249740] [lap_timer]: Start point recorded: x=4.09, y=5.20
+[ERROR] [1796639758.411579368] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.414297259] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.415749070] [lap_timer]: Start point recorded: x=4.09, y=5.20
+[ERROR] [1796639758.422801614] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.424647567] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639758.427288287] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.430069028] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.433842237] [lap_timer]: Start point recorded: x=4.10, y=5.20
+[ERROR] [1796639758.437827272] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.440785080] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.446412147] [lap_timer]: Start point recorded: x=4.10, y=5.20
+[ERROR] [1796639758.448375154] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.451064868] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.451842853] [lap_timer]: Start point recorded: x=4.10, y=5.20
+[ERROR] [1796639758.471981832] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.474707291] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.475784348] [lap_timer]: Start point recorded: x=4.12, y=5.20
+[ERROR] [1796639758.487952784] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.490516246] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.493814011] [lap_timer]: Start point recorded: x=4.13, y=5.20
+[ERROR] [1796639758.498398469] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.501295223] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.506110987] [lap_timer]: Start point recorded: x=4.13, y=5.20
+[ERROR] [1796639758.522255925] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.524920308] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639758.527558537] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.530040140] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.530420914] [lap_timer]: Start point recorded: x=4.15, y=5.20
+[ERROR] [1796639758.535271999] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.538006110] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.541836667] [lap_timer]: Start point recorded: x=4.15, y=5.20
+[ERROR] [1796639758.545625129] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.548734691] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.554199880] [lap_timer]: Start point recorded: x=4.16, y=5.20
+[ERROR] [1796639758.556297820] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.558848769] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.559781236] [lap_timer]: Start point recorded: x=4.16, y=5.20
+[ERROR] [1796639758.564098703] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.566757911] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.572497086] [lap_timer]: Start point recorded: x=4.16, y=5.20
+[ERROR] [1796639758.574698900] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.577265806] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.577845848] [lap_timer]: Start point recorded: x=4.16, y=5.20
+[ERROR] [1796639758.593133101] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.595694087] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.596266867] [lap_timer]: Start point recorded: x=4.17, y=5.20
+[ERROR] [1796639758.611794685] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.614864043] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639758.616847937] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.619523078] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.620096759] [lap_timer]: Start point recorded: x=4.19, y=5.20
+[ERROR] [1796639758.622113627] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.624776565] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.625909389] [lap_timer]: Start point recorded: x=4.19, y=5.20
+[ERROR] [1796639758.627495911] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.630048694] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.631788862] [lap_timer]: Start point recorded: x=4.19, y=5.20
+[ERROR] [1796639758.635304667] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.637905489] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.638426144] [lap_timer]: Start point recorded: x=4.19, y=5.20
+[ERROR] [1796639758.640466881] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.643157543] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.643751195] [lap_timer]: Start point recorded: x=4.19, y=5.20
+[ERROR] [1796639758.653504737] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.656732357] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.662038151] [lap_timer]: Start point recorded: x=4.20, y=5.20
+[ERROR] [1796639758.664070710] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.666697377] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.667771325] [lap_timer]: Start point recorded: x=4.20, y=5.20
+[ERROR] [1796639758.669360666] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.672055049] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.673873197] [lap_timer]: Start point recorded: x=4.20, y=5.20
+[ERROR] [1796639758.677259448] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.679866977] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.680493765] [lap_timer]: Start point recorded: x=4.20, y=5.20
+[ERROR] [1796639758.682532193] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.685220578] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.685902753] [lap_timer]: Start point recorded: x=4.20, y=5.20
+[ERROR] [1796639758.690377668] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.695612008] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.697757068] [lap_timer]: Start point recorded: x=4.20, y=5.20
+[ERROR] [1796639758.703532214] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.706186231] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.709773806] [lap_timer]: Start point recorded: x=4.20, y=5.20
+[ERROR] [1796639758.719494692] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.722017919] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.722445538] [lap_timer]: Start point recorded: x=4.21, y=5.20
+[ERROR] [1796639758.727327149] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.729946411] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.733862256] [lap_timer]: Start point recorded: x=4.21, y=5.20
+[ERROR] [1796639758.737762873] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.740748377] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639758.745578515] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.748260874] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.751771927] [lap_timer]: Start point recorded: x=4.22, y=5.20
+[ERROR] [1796639758.761415570] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.764729299] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639758.769368313] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.771921342] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.775890392] [lap_timer]: Start point recorded: x=4.23, y=5.20
+[ERROR] [1796639758.782758599] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.785110705] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.788346872] [lap_timer]: Start point recorded: x=4.23, y=5.20
+[ERROR] [1796639758.793158739] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.795617893] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.799816882] [lap_timer]: Start point recorded: x=4.24, y=5.20
+[ERROR] [1796639758.803489409] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.806727655] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.811985511] [lap_timer]: Start point recorded: x=4.24, y=5.20
+[ERROR] [1796639758.816683097] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.819298422] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.823827000] [lap_timer]: Start point recorded: x=4.25, y=5.20
+[ERROR] [1796639758.829871556] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.832500716] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.835710007] [lap_timer]: Start point recorded: x=4.25, y=5.20
+[ERROR] [1796639758.843070916] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.845599568] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.847836469] [lap_timer]: Start point recorded: x=4.26, y=5.20
+[ERROR] [1796639758.850963645] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.853576636] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.854145270] [lap_timer]: Start point recorded: x=4.26, y=5.20
+[ERROR] [1796639758.856151858] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.858803406] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.859782203] [lap_timer]: Start point recorded: x=4.26, y=5.20
+[ERROR] [1796639758.861487012] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.864060298] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.865802535] [lap_timer]: Start point recorded: x=4.26, y=5.20
+[ERROR] [1796639758.874615983] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.877278125] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.877851889] [lap_timer]: Start point recorded: x=4.26, y=5.20
+[ERROR] [1796639758.887690221] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.891052998] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639758.893196039] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.895885419] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.896610116] [lap_timer]: Start point recorded: x=4.27, y=5.20
+[ERROR] [1796639758.901204664] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.903766601] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639758.906360441] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.911673115] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.914115032] [lap_timer]: Start point recorded: x=4.27, y=5.20
+[ERROR] [1796639758.914914081] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.916851442] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.919964133] [lap_timer]: Start point recorded: x=4.27, y=5.20
+[ERROR] [1796639758.927172487] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.929799096] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.931774724] [lap_timer]: Start point recorded: x=4.28, y=5.20
+[ERROR] [1796639758.932873294] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.935228991] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.939154676] [lap_timer]: Start point recorded: x=4.28, y=5.20
+[ERROR] [1796639758.941182412] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.944094364] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.945553376] [lap_timer]: Start point recorded: x=4.28, y=5.20
+[ERROR] [1796639758.949877895] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.952779651] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639758.954344936] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.961945153] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.962532912] [lap_timer]: Start point recorded: x=4.28, y=5.20
+[ERROR] [1796639758.964101220] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.966874111] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.967831737] [lap_timer]: Start point recorded: x=4.28, y=5.20
+[ERROR] [1796639758.969418275] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.971903600] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.974034730] [lap_timer]: Start point recorded: x=4.28, y=5.20
+[ERROR] [1796639758.979847907] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.982743211] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.985785933] [lap_timer]: Start point recorded: x=4.29, y=5.20
+[ERROR] [1796639758.987719523] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639758.990543839] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639758.992118006] [lap_timer]: Start point recorded: x=4.29, y=5.20
+[ERROR] [1796639758.996392747] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.002472106] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.006849975] [lap_timer]: Start point recorded: x=4.29, y=5.20
+[ERROR] [1796639759.011358259] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.013034968] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.013936083] [lap_timer]: Start point recorded: x=4.29, y=5.20
+[ERROR] [1796639759.018150271] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.019459843] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.022811911] [lap_timer]: Start point recorded: x=4.29, y=5.20
+[ERROR] [1796639759.027319782] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.029984871] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.033840279] [lap_timer]: Start point recorded: x=4.30, y=5.20
+[ERROR] [1796639759.037974581] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.040869583] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.043150870] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.045805807] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.046435658] [lap_timer]: Start point recorded: x=4.30, y=5.20
+[ERROR] [1796639759.048225039] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.051108792] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.051842226] [lap_timer]: Start point recorded: x=4.30, y=5.20
+[ERROR] [1796639759.053566492] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.056239008] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.057750737] [lap_timer]: Start point recorded: x=4.30, y=5.20
+[ERROR] [1796639759.061407976] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.064695526] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.069281261] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.072105992] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.075957246] [lap_timer]: Start point recorded: x=4.30, y=5.20
+[ERROR] [1796639759.077343266] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.080009865] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.081948128] [lap_timer]: Start point recorded: x=4.30, y=5.20
+[ERROR] [1796639759.087772245] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.090516613] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.093954839] [lap_timer]: Start point recorded: x=4.31, y=5.20
+[ERROR] [1796639759.098365491] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.101042782] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.105936394] [lap_timer]: Start point recorded: x=4.31, y=5.20
+[ERROR] [1796639759.106774257] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.108913020] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.112173017] [lap_timer]: Start point recorded: x=4.31, y=5.20
+[ERROR] [1796639759.116993423] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.119568902] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.124207019] [lap_timer]: Start point recorded: x=4.32, y=5.20
+[ERROR] [1796639759.127735093] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.130803470] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.131507388] [lap_timer]: Start point recorded: x=4.32, y=5.20
+[ERROR] [1796639759.135514874] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.137914408] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.141883692] [lap_timer]: Start point recorded: x=4.32, y=5.20
+[ERROR] [1796639759.143183218] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.145822484] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.148005884] [lap_timer]: Start point recorded: x=4.32, y=5.20
+[ERROR] [1796639759.148856755] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.151070986] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.154245749] [lap_timer]: Start point recorded: x=4.32, y=5.20
+[ERROR] [1796639759.158919028] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.161495129] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.165893923] [lap_timer]: Start point recorded: x=4.33, y=5.20
+[ERROR] [1796639759.169368518] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.172674022] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.177757283] [lap_timer]: Start point recorded: x=4.33, y=5.20
+[ERROR] [1796639759.179862414] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.182518170] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.183750123] [lap_timer]: Start point recorded: x=4.33, y=5.20
+[ERROR] [1796639759.185071336] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.190688267] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.196195465] [lap_timer]: Start point recorded: x=4.33, y=5.20
+[ERROR] [1796639759.200932944] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.203522403] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.207848776] [lap_timer]: Start point recorded: x=4.34, y=5.20
+[ERROR] [1796639759.211595347] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.214792733] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.219834354] [lap_timer]: Start point recorded: x=4.34, y=5.20
+[ERROR] [1796639759.224574316] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.229954959] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.231795046] [lap_timer]: Start point recorded: x=4.35, y=5.20
+[ERROR] [1796639759.235102374] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.237735489] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.238328441] [lap_timer]: Start point recorded: x=4.35, y=5.20
+[ERROR] [1796639759.240375125] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.242977860] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.243761643] [lap_timer]: Start point recorded: x=4.35, y=5.20
+[ERROR] [1796639759.248302090] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.250913500] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.255819197] [lap_timer]: Start point recorded: x=4.35, y=5.20
+[ERROR] [1796639759.261421406] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.264063577] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.267853683] [lap_timer]: Start point recorded: x=4.36, y=5.20
+[ERROR] [1796639759.269311155] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.271880409] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.273862568] [lap_timer]: Start point recorded: x=4.36, y=5.20
+[ERROR] [1796639759.279830041] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.282502279] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.285779427] [lap_timer]: Start point recorded: x=4.36, y=5.20
+[ERROR] [1796639759.292949955] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.295631952] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.297823731] [lap_timer]: Start point recorded: x=4.36, y=5.20
+[ERROR] [1796639759.298644073] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.300892360] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.304065635] [lap_timer]: Start point recorded: x=4.37, y=5.20
+[ERROR] [1796639759.306162078] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.308883578] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.309776556] [lap_timer]: Start point recorded: x=4.37, y=5.20
+[ERROR] [1796639759.314067008] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.316717420] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.319355166] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.322861418] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.324738367] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.327358049] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.327823597] [lap_timer]: Start point recorded: x=4.37, y=5.20
+[ERROR] [1796639759.335313235] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.337920349] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.339923953] [lap_timer]: Start point recorded: x=4.37, y=5.20
+[ERROR] [1796639759.348519406] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.351252896] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.352046576] [lap_timer]: Start point recorded: x=4.38, y=5.20
+[ERROR] [1796639759.356370615] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.358985730] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.364232308] [lap_timer]: Start point recorded: x=4.38, y=5.20
+[ERROR] [1796639759.365005715] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.366937455] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.370327849] [lap_timer]: Start point recorded: x=4.38, y=5.20
+[ERROR] [1796639759.379963742] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.382759376] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.387823738] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.390609538] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.393294790] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.395848002] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.400002467] [lap_timer]: Start point recorded: x=4.39, y=5.20
+[ERROR] [1796639759.401210284] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.403652720] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.406000152] [lap_timer]: Start point recorded: x=4.39, y=5.20
+[ERROR] [1796639759.411506861] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.414231991] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.417929423] [lap_timer]: Start point recorded: x=4.40, y=5.20
+[ERROR] [1796639759.422251842] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.427454578] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.430632196] [lap_timer]: Start point recorded: x=4.40, y=5.20
+[ERROR] [1796639759.440572396] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.443107625] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.445556509] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.448658912] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.451084902] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.453495325] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.454093316] [lap_timer]: Start point recorded: x=4.41, y=5.20
+[ERROR] [1796639759.461718960] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.464390446] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.465899891] [lap_timer]: Start point recorded: x=4.41, y=5.20
+[ERROR] [1796639759.474583862] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.477194037] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.477805443] [lap_timer]: Start point recorded: x=4.42, y=5.20
+[ERROR] [1796639759.485184205] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.487805617] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.489998341] [lap_timer]: Start point recorded: x=4.42, y=5.20
+[ERROR] [1796639759.504642879] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.507154761] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.507791464] [lap_timer]: Start point recorded: x=4.43, y=5.20
+[ERROR] [1796639759.509828152] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.512529008] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.513801145] [lap_timer]: Start point recorded: x=4.43, y=5.20
+[ERROR] [1796639759.525577736] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.528107183] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.531772933] [lap_timer]: Start point recorded: x=4.44, y=5.20
+[ERROR] [1796639759.538948261] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.541451814] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.544580587] [lap_timer]: Start point recorded: x=4.44, y=5.20
+[ERROR] [1796639759.546665885] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.549340987] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.550300214] [lap_timer]: Start point recorded: x=4.44, y=5.20
+[ERROR] [1796639759.552209710] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.554775420] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.556131173] [lap_timer]: Start point recorded: x=4.45, y=5.20
+[ERROR] [1796639759.562825258] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.568008189] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.568628826] [lap_timer]: Start point recorded: x=4.45, y=5.20
+[ERROR] [1796639759.575876966] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.578562793] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.581990246] [lap_timer]: Start point recorded: x=4.45, y=5.20
+[ERROR] [1796639759.586342046] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.589271320] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.592142783] [lap_timer]: Start point recorded: x=4.46, y=5.20
+[ERROR] [1796639759.594199783] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.596934469] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.597900938] [lap_timer]: Start point recorded: x=4.46, y=5.20
+[ERROR] [1796639759.606354918] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.609111321] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.609917352] [lap_timer]: Start point recorded: x=4.46, y=5.20
+[ERROR] [1796639759.614225011] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.616937401] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.622298613] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.624543977] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.627892774] [lap_timer]: Start point recorded: x=4.46, y=5.20
+[ERROR] [1796639759.630373853] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.633295367] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.634806309] [lap_timer]: Start point recorded: x=4.47, y=5.20
+[ERROR] [1796639759.642275752] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.643674538] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.647125528] [lap_timer]: Start point recorded: x=4.47, y=5.20
+[ERROR] [1796639759.651322773] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.653861430] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.657926628] [lap_timer]: Start point recorded: x=4.47, y=5.20
+[ERROR] [1796639759.664217204] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.667077437] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.671136716] [lap_timer]: Start point recorded: x=4.48, y=5.20
+[ERROR] [1796639759.678619562] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.680208521] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.682125985] [lap_timer]: Start point recorded: x=4.48, y=5.20
+[ERROR] [1796639759.685244166] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.687796124] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.688423503] [lap_timer]: Start point recorded: x=4.48, y=5.20
+[ERROR] [1796639759.695746943] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.698393206] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.699947243] [lap_timer]: Start point recorded: x=4.49, y=5.20
+[ERROR] [1796639759.703722230] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.706815099] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.708941057] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.711562570] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.712168772] [lap_timer]: Start point recorded: x=4.49, y=5.20
+[ERROR] [1796639759.714209241] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.716709977] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.717953577] [lap_timer]: Start point recorded: x=4.49, y=5.20
+[ERROR] [1796639759.719448087] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.722031690] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.723976740] [lap_timer]: Start point recorded: x=4.49, y=5.20
+[ERROR] [1796639759.727358907] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.729913746] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.730336835] [lap_timer]: Start point recorded: x=4.49, y=5.20
+[ERROR] [1796639759.740406309] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.745677899] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.747775194] [lap_timer]: Start point recorded: x=4.50, y=5.20
+[ERROR] [1796639759.748627148] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.750863354] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.754134154] [lap_timer]: Start point recorded: x=4.50, y=5.20
+[ERROR] [1796639759.758743698] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.761397673] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.765794469] [lap_timer]: Start point recorded: x=4.50, y=5.20
+[ERROR] [1796639759.769327481] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.772916536] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.777296584] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.779970780] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.783928840] [lap_timer]: Start point recorded: x=4.51, y=5.20
+[ERROR] [1796639759.785177865] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.787823731] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.789942665] [lap_timer]: Start point recorded: x=4.51, y=5.20
+[ERROR] [1796639759.793111581] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.795752353] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.796374640] [lap_timer]: Start point recorded: x=4.51, y=5.20
+[ERROR] [1796639759.800941554] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.803501993] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.807868910] [lap_timer]: Start point recorded: x=4.51, y=5.20
+[ERROR] [1796639759.819333608] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.824614976] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.825934036] [lap_timer]: Start point recorded: x=4.52, y=5.20
+[ERROR] [1796639759.840347699] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.843074178] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.843810432] [lap_timer]: Start point recorded: x=4.53, y=5.20
+[ERROR] [1796639759.853486587] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.858917682] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.861430593] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.864027681] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.866657087] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.869371451] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.871868130] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.879829273] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.880348304] [lap_timer]: Start point recorded: x=4.54, y=5.20
+[ERROR] [1796639759.885144975] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.887747390] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.891829888] [lap_timer]: Start point recorded: x=4.54, y=5.20
+[ERROR] [1796639759.898785550] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.901010548] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.903511276] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.906205954] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.909784547] [lap_timer]: Start point recorded: x=4.55, y=5.20
+[ERROR] [1796639759.911507480] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.914177581] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.915794194] [lap_timer]: Start point recorded: x=4.55, y=5.20
+[ERROR] [1796639759.919370438] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.922760862] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.924598162] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.927522527] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.928473997] [lap_timer]: Start point recorded: x=4.55, y=5.20
+[ERROR] [1796639759.932781175] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.935137241] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.939868113] [lap_timer]: Start point recorded: x=4.55, y=5.20
+[ERROR] [1796639759.943223918] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.948637482] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.952104864] [lap_timer]: Start point recorded: x=4.56, y=5.20
+[ERROR] [1796639759.953810531] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.956532722] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.958092264] [lap_timer]: Start point recorded: x=4.56, y=5.20
+[ERROR] [1796639759.961719615] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.965020901] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639759.969579471] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.972184237] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.976152550] [lap_timer]: Start point recorded: x=4.56, y=5.20
+[ERROR] [1796639759.977237432] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.979956136] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.981906448] [lap_timer]: Start point recorded: x=4.56, y=5.20
+[ERROR] [1796639759.993004066] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639759.995644272] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639759.999880474] [lap_timer]: Start point recorded: x=4.57, y=5.20
+[ERROR] [1796639760.006933474] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.008957599] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.012326511] [lap_timer]: Start point recorded: x=4.57, y=5.20
+[ERROR] [1796639760.020168149] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.022338702] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.024178005] [lap_timer]: Start point recorded: x=4.58, y=5.20
+[ERROR] [1796639760.027312239] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.029897493] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.030576051] [lap_timer]: Start point recorded: x=4.58, y=5.20
+[ERROR] [1796639760.041092575] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.044544165] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.046237485] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.049960311] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.051013550] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.053660853] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.054330935] [lap_timer]: Start point recorded: x=4.59, y=5.20
+[ERROR] [1796639760.061413001] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.064022687] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.065807637] [lap_timer]: Start point recorded: x=4.59, y=5.20
+[ERROR] [1796639760.069341199] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.071897641] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.072614404] [lap_timer]: Start point recorded: x=4.59, y=5.20
+[ERROR] [1796639760.077343198] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.079962031] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.082605733] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.085283445] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.089940243] [lap_timer]: Start point recorded: x=4.59, y=5.20
+[ERROR] [1796639760.090753196] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.093076047] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.096249045] [lap_timer]: Start point recorded: x=4.60, y=5.20
+[ERROR] [1796639760.098312293] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.100917512] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.101801759] [lap_timer]: Start point recorded: x=4.60, y=5.20
+[ERROR] [1796639760.103520766] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.106138573] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.107815970] [lap_timer]: Start point recorded: x=4.60, y=5.20
+[ERROR] [1796639760.111431944] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.114687977] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.119332866] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.121943155] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.125784846] [lap_timer]: Start point recorded: x=4.60, y=5.20
+[ERROR] [1796639760.127227374] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.129824377] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.131864899] [lap_timer]: Start point recorded: x=4.60, y=5.20
+[ERROR] [1796639760.135224127] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.137648510] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.138416758] [lap_timer]: Start point recorded: x=4.60, y=5.20
+[ERROR] [1796639760.140363573] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.143032762] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.143782227] [lap_timer]: Start point recorded: x=4.60, y=5.20
+[ERROR] [1796639760.145566120] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.148327399] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.149812791] [lap_timer]: Start point recorded: x=4.60, y=5.20
+[ERROR] [1796639760.158820921] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.161408926] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.161990688] [lap_timer]: Start point recorded: x=4.61, y=5.20
+[ERROR] [1796639760.166664952] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.169314530] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.173807920] [lap_timer]: Start point recorded: x=4.61, y=5.20
+[ERROR] [1796639760.177189857] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.179847014] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.180287858] [lap_timer]: Start point recorded: x=4.61, y=5.20
+[ERROR] [1796639760.182438043] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.185088835] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.185864019] [lap_timer]: Start point recorded: x=4.61, y=5.20
+[ERROR] [1796639760.198716608] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.200926987] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.204139724] [lap_timer]: Start point recorded: x=4.62, y=5.20
+[ERROR] [1796639760.208861647] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.211452674] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.216000032] [lap_timer]: Start point recorded: x=4.63, y=5.20
+[ERROR] [1796639760.227527593] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.230127827] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.234554849] [lap_timer]: Start point recorded: x=4.64, y=5.20
+[ERROR] [1796639760.235968587] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.238763038] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.240511829] [lap_timer]: Start point recorded: x=4.64, y=5.20
+[ERROR] [1796639760.241896035] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.243501685] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.248313069] [lap_timer]: Start point recorded: x=4.64, y=5.20
+[ERROR] [1796639760.249579539] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.251807470] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.252986569] [lap_timer]: Start point recorded: x=4.64, y=5.20
+[ERROR] [1796639760.254379760] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.256614079] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.258088357] [lap_timer]: Start point recorded: x=4.64, y=5.20
+[ERROR] [1796639760.259083713] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.261552753] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.264073017] [lap_timer]: Start point recorded: x=4.64, y=5.20
+[ERROR] [1796639760.269462217] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.274739735] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.275970071] [lap_timer]: Start point recorded: x=4.64, y=5.20
+[ERROR] [1796639760.282962361] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.285221051] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.288400429] [lap_timer]: Start point recorded: x=4.65, y=5.20
+[ERROR] [1796639760.290394366] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.292993554] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.293759644] [lap_timer]: Start point recorded: x=4.65, y=5.20
+[ERROR] [1796639760.298405228] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.301000770] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.305783984] [lap_timer]: Start point recorded: x=4.65, y=5.20
+[ERROR] [1796639760.311412471] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.314107837] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.317692181] [lap_timer]: Start point recorded: x=4.66, y=5.20
+[ERROR] [1796639760.319274735] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.321892512] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.323802282] [lap_timer]: Start point recorded: x=4.66, y=5.20
+[ERROR] [1796639760.327207657] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.329867365] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.330334304] [lap_timer]: Start point recorded: x=4.66, y=5.20
+[ERROR] [1796639760.332484208] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.335122809] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.335835530] [lap_timer]: Start point recorded: x=4.66, y=5.20
+[ERROR] [1796639760.337672147] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.340567167] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.341908108] [lap_timer]: Start point recorded: x=4.66, y=5.20
+[ERROR] [1796639760.346038395] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.349540629] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.351259338] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.353804518] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.354560767] [lap_timer]: Start point recorded: x=4.66, y=5.20
+[ERROR] [1796639760.358974830] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.361539183] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.365899958] [lap_timer]: Start point recorded: x=4.66, y=5.20
+[ERROR] [1796639760.366783465] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.377358575] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.377939344] [lap_timer]: Start point recorded: x=4.66, y=5.20
+[ERROR] [1796639760.382499384] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.385160478] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.389861859] [lap_timer]: Start point recorded: x=4.67, y=5.20
+[ERROR] [1796639760.390745459] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.392976592] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.396253493] [lap_timer]: Start point recorded: x=4.67, y=5.20
+[ERROR] [1796639760.400976076] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.403503115] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.407892517] [lap_timer]: Start point recorded: x=4.67, y=5.20
+[ERROR] [1796639760.411424059] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.416681797] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.419874312] [lap_timer]: Start point recorded: x=4.67, y=5.20
+[ERROR] [1796639760.424612973] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.429838556] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.431946717] [lap_timer]: Start point recorded: x=4.68, y=5.20
+[ERROR] [1796639760.432801736] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.435132844] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.437749656] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.440396612] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.443768442] [lap_timer]: Start point recorded: x=4.68, y=5.20
+[ERROR] [1796639760.445627959] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.448284877] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.449861370] [lap_timer]: Start point recorded: x=4.68, y=5.20
+[ERROR] [1796639760.456734018] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.458818323] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.462049149] [lap_timer]: Start point recorded: x=4.68, y=5.20
+[ERROR] [1796639760.464079320] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.466703523] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.467772990] [lap_timer]: Start point recorded: x=4.68, y=5.20
+[ERROR] [1796639760.472309382] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.474959668] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.477567166] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.480191502] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.480900490] [lap_timer]: Start point recorded: x=4.69, y=5.20
+[ERROR] [1796639760.482570597] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.485107578] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.485738069] [lap_timer]: Start point recorded: x=4.69, y=5.20
+[ERROR] [1796639760.487693741] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.490346966] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.491850006] [lap_timer]: Start point recorded: x=4.69, y=5.20
+[ERROR] [1796639760.495638556] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.498726638] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.503476775] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.506179941] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.508764076] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.511391475] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.514081909] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.516694875] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.521777138] [lap_timer]: Start point recorded: x=4.69, y=5.20
+[ERROR] [1796639760.522683403] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.524668923] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.527810232] [lap_timer]: Start point recorded: x=4.69, y=5.20
+[ERROR] [1796639760.529825165] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.532491478] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.533775909] [lap_timer]: Start point recorded: x=4.69, y=5.20
+[ERROR] [1796639760.537742189] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.543108837] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.545593363] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.548657597] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.551286734] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.553788727] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.556476354] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.559121715] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.564239070] [lap_timer]: Start point recorded: x=4.70, y=5.20
+[ERROR] [1796639760.569468171] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.572081785] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.574727325] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.577350112] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.581960422] [lap_timer]: Start point recorded: x=4.70, y=5.20
+[ERROR] [1796639760.587838502] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.590799203] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.594330848] [lap_timer]: Start point recorded: x=4.71, y=5.20
+[ERROR] [1796639760.596069485] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.598677283] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.600378674] [lap_timer]: Start point recorded: x=4.71, y=5.20
+[ERROR] [1796639760.603952103] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.607283250] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.609273401] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.611637578] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.612215121] [lap_timer]: Start point recorded: x=4.71, y=5.20
+[ERROR] [1796639760.614174533] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.616773143] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.617893429] [lap_timer]: Start point recorded: x=4.71, y=5.20
+[ERROR] [1796639760.619439502] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.621976848] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.624011239] [lap_timer]: Start point recorded: x=4.71, y=5.20
+[ERROR] [1796639760.624813700] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.627278938] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.629916345] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.632636319] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.635215436] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.643085325] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.645654426] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.648753177] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.653546323] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.656162562] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.658855983] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.664009132] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.665945511] [lap_timer]: Start point recorded: x=4.72, y=5.20
+[ERROR] [1796639760.666757250] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.672789611] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.674585736] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.677248221] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.677972555] [lap_timer]: Start point recorded: x=4.72, y=5.20
+[ERROR] [1796639760.679835135] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.682468118] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.683852604] [lap_timer]: Start point recorded: x=4.72, y=5.20
+[ERROR] [1796639760.690935948] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.693198818] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.695704425] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.698339957] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.700982838] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.703656609] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.706240174] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.709013670] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.711401943] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.714681443] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.716672031] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.719302195] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.719884124] [lap_timer]: Start point recorded: x=4.72, y=5.20
+[ERROR] [1796639760.721860551] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.724541850] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.725774372] [lap_timer]: Start point recorded: x=4.72, y=5.20
+[ERROR] [1796639760.727215590] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.729945005] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.731817896] [lap_timer]: Start point recorded: x=4.73, y=5.20
+[ERROR] [1796639760.732701299] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.735164278] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.737780340] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.740370113] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.743761333] [lap_timer]: Start point recorded: x=4.73, y=5.20
+[ERROR] [1796639760.745659415] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.748239601] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.749849706] [lap_timer]: Start point recorded: x=4.73, y=5.20
+[ERROR] [1796639760.750868576] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.753548017] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.755779898] [lap_timer]: Start point recorded: x=4.73, y=5.20
+[ERROR] [1796639760.756721861] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.758859991] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.761479833] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.764108659] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.766679964] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.774853025] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.777280069] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.779916436] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.780482788] [lap_timer]: Start point recorded: x=4.73, y=5.20
+[ERROR] [1796639760.785167007] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.787764641] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.790420286] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.795684655] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.797812856] [lap_timer]: Start point recorded: x=4.73, y=5.20
+[ERROR] [1796639760.800954738] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.803557689] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.804166096] [lap_timer]: Start point recorded: x=4.73, y=5.20
+[ERROR] [1796639760.806208339] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.808888295] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.809806834] [lap_timer]: Start point recorded: x=4.73, y=5.20
+[ERROR] [1796639760.811474732] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.814111236] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.815817423] [lap_timer]: Start point recorded: x=4.74, y=5.20
+[ERROR] [1796639760.816657190] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.819331638] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.821786326] [lap_timer]: Start point recorded: x=4.74, y=5.20
+[ERROR] [1796639760.822737105] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.824585991] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.827200271] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.829796832] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.833758765] [lap_timer]: Start point recorded: x=4.74, y=5.20
+[ERROR] [1796639760.835097565] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.837669502] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.839860930] [lap_timer]: Start point recorded: x=4.74, y=5.20
+[ERROR] [1796639760.840677274] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.842994048] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.845560515] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.848325596] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.850882650] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.853501785] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.857844057] [lap_timer]: Start point recorded: x=4.74, y=5.20
+[ERROR] [1796639760.858905931] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.866676401] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.869872103] [lap_timer]: Start point recorded: x=4.74, y=5.20
+[ERROR] [1796639760.871940386] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.874510043] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.875800724] [lap_timer]: Start point recorded: x=4.74, y=5.20
+[ERROR] [1796639760.877177371] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.879824465] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.881823187] [lap_timer]: Start point recorded: x=4.74, y=5.20
+[ERROR] [1796639760.885133113] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.887723762] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.888334516] [lap_timer]: Start point recorded: x=4.74, y=5.20
+[ERROR] [1796639760.893131245] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.895655474] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.898242464] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.900879845] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.905813744] [lap_timer]: Start point recorded: x=4.75, y=5.20
+[ERROR] [1796639760.906675109] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.908827074] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.911430944] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.916702982] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.917770927] [lap_timer]: Start point recorded: x=4.75, y=5.20
+[ERROR] [1796639760.921861344] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.924741372] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.927141743] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.929987566] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.930502252] [lap_timer]: Start point recorded: x=4.75, y=5.20
+[ERROR] [1796639760.932473741] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.935261284] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.935893597] [lap_timer]: Start point recorded: x=4.75, y=5.20
+[ERROR] [1796639760.937740481] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.940372467] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.941761489] [lap_timer]: Start point recorded: x=4.75, y=5.20
+[ERROR] [1796639760.942994692] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.945590723] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.947781110] [lap_timer]: Start point recorded: x=4.75, y=5.20
+[ERROR] [1796639760.948673551] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.950933320] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.953538451] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.956290463] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.958880741] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.961483262] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.965811131] [lap_timer]: Start point recorded: x=4.75, y=5.20
+[ERROR] [1796639760.966756859] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.969392011] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.971793652] [lap_timer]: Start point recorded: x=4.76, y=5.20
+[ERROR] [1796639760.972779243] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.977210107] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639760.977826038] [lap_timer]: Start point recorded: x=4.76, y=5.20
+[ERROR] [1796639760.982438693] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.985181212] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.987940455] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.990760946] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639760.993115296] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639760.998331563] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.000926044] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.003548090] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.006127895] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.011393995] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.013760166] [lap_timer]: Start point recorded: x=4.76, y=5.20
+[ERROR] [1796639761.014670509] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.016695460] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.019358943] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.021944183] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.024599496] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.027310047] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.029843310] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.032823691] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.038386235] [lap_timer]: Start point recorded: x=4.76, y=5.20
+[ERROR] [1796639761.040441970] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.045621927] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.048347522] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.050918185] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.053470641] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.056823269] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.058868920] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.061414182] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.062032054] [lap_timer]: Start point recorded: x=4.77, y=5.20
+[ERROR] [1796639761.064106379] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.069339389] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.072025421] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.077219187] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.080386486] [lap_timer]: Start point recorded: x=4.77, y=5.20
+[ERROR] [1796639761.082496110] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.085174866] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.085893068] [lap_timer]: Start point recorded: x=4.77, y=5.20
+[ERROR] [1796639761.093071567] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.098804262] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.103502474] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.106165102] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.109786182] [lap_timer]: Start point recorded: x=4.77, y=5.20
+[ERROR] [1796639761.111408001] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.114012725] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.115803065] [lap_timer]: Start point recorded: x=4.77, y=5.20
+[ERROR] [1796639761.119351101] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.124650048] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.127195634] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.129801162] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.133855667] [lap_timer]: Start point recorded: x=4.78, y=5.20
+[ERROR] [1796639761.140733734] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.143025826] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.146329908] [lap_timer]: Start point recorded: x=4.78, y=5.20
+[ERROR] [1796639761.150953216] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.153531738] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.156145278] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.158863021] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.163770933] [lap_timer]: Start point recorded: x=4.79, y=5.20
+[ERROR] [1796639761.166658457] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.169306187] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.169879810] [lap_timer]: Start point recorded: x=4.79, y=5.20
+[ERROR] [1796639761.171919894] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.174612643] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.175803431] [lap_timer]: Start point recorded: x=4.79, y=5.20
+[ERROR] [1796639761.177224980] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.179808581] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.181785811] [lap_timer]: Start point recorded: x=4.79, y=5.20
+[ERROR] [1796639761.185073967] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.187762964] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.188431415] [lap_timer]: Start point recorded: x=4.79, y=5.20
+[ERROR] [1796639761.195613267] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.198381012] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.199863006] [lap_timer]: Start point recorded: x=4.79, y=5.20
+[ERROR] [1796639761.203546492] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.206789163] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.211393187] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.216658936] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.217767901] [lap_timer]: Start point recorded: x=4.80, y=5.20
+[ERROR] [1796639761.221998980] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.224698773] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.227172083] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.229804346] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.230301245] [lap_timer]: Start point recorded: x=4.80, y=5.20
+[ERROR] [1796639761.235107245] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.237733239] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.241776996] [lap_timer]: Start point recorded: x=4.80, y=5.20
+[ERROR] [1796639761.242941415] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.245561513] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.247873199] [lap_timer]: Start point recorded: x=4.80, y=5.20
+[ERROR] [1796639761.248729216] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.250889098] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.253493932] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.256169673] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.259844421] [lap_timer]: Start point recorded: x=4.80, y=5.20
+[ERROR] [1796639761.261410854] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.264051302] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.265806471] [lap_timer]: Start point recorded: x=4.81, y=5.20
+[ERROR] [1796639761.274562468] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.277152601] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.277799574] [lap_timer]: Start point recorded: x=4.81, y=5.20
+[ERROR] [1796639761.279868737] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.282463006] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.283765295] [lap_timer]: Start point recorded: x=4.81, y=5.20
+[ERROR] [1796639761.287722579] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.290647705] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.292958012] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.295610383] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.296263263] [lap_timer]: Start point recorded: x=4.81, y=5.20
+[ERROR] [1796639761.300875565] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.303480808] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.307886763] [lap_timer]: Start point recorded: x=4.81, y=5.20
+[ERROR] [1796639761.308805724] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.311419952] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.313796390] [lap_timer]: Start point recorded: x=4.81, y=5.20
+[ERROR] [1796639761.316640271] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.319309859] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.319870058] [lap_timer]: Start point recorded: x=4.82, y=5.20
+[ERROR] [1796639761.321880136] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.324570224] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.325829723] [lap_timer]: Start point recorded: x=4.82, y=5.20
+[ERROR] [1796639761.329906766] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.332788469] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.335092209] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.337725825] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.338326921] [lap_timer]: Start point recorded: x=4.82, y=5.20
+[ERROR] [1796639761.343081573] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.345609789] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.348258052] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.350827983] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.355950677] [lap_timer]: Start point recorded: x=4.82, y=5.20
+[ERROR] [1796639761.364169201] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.366790180] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.367979197] [lap_timer]: Start point recorded: x=4.82, y=5.20
+[ERROR] [1796639761.374785726] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.377311429] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.380437910] [lap_timer]: Start point recorded: x=4.82, y=5.20
+[ERROR] [1796639761.385209944] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.387905428] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[ERROR] [1796639761.390492204] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.393070072] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.398016220] [lap_timer]: Start point recorded: x=4.83, y=5.20
+[ERROR] [1796639761.401047711] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.403657826] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.404291616] [lap_timer]: Start point recorded: x=4.83, y=5.20
+[ERROR] [1796639761.411529860] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.414323934] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.415818905] [lap_timer]: Start point recorded: x=4.83, y=5.20
+[ERROR] [1796639761.427327127] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.429969805] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.433987632] [lap_timer]: Start point recorded: x=4.84, y=5.20
+[ERROR] [1796639761.456267943] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.458951293] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.463942103] [lap_timer]: Start point recorded: x=4.85, y=5.20
+[ERROR] [1796639761.477436568] [lap_timer]: COLLISION DETECTED! Attempt invalid. Clean lap count reset to 0.
+[INFO] [1796639761.479944846] [lap_timer]: Collision status cleared. Ready for a new attempt.
+[INFO] [1796639761.481945043] [lap_timer]: Start point recorded: x=4.86, y=5.20

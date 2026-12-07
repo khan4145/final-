@@ -1,0 +1,32 @@
+
+Files:             catalunya_2cars_20261207_182050_0.db3
+Bag size:          3.2 GiB
+Storage id:        sqlite3
+Duration:          949.875631992s
+Start:             Dec  7 2026 18:21:07.311603388 (1796635267.311603388)
+End:               Dec  7 2026 18:36:57.187235380 (1796636217.187235380)
+Messages:          3719146
+Topic information: Topic: /drive | Type: ackermann_msgs/msg/AckermannDriveStamped | Count: 236678 | Serialization Format: cdr
+                   Topic: /goal_pose | Type: geometry_msgs/msg/PoseStamped | Count: 0 | Serialization Format: cdr
+                   Topic: /events/write_split | Type: rosbag2_interfaces/msg/WriteSplitEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /opp_robot_description | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /ego_robot_description | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /ego_racecar/opp_odom | Type: nav_msgs/msg/Odometry | Count: 237208 | Serialization Format: cdr
+                   Topic: /initialpose | Type: geometry_msgs/msg/PoseWithCovarianceStamped | Count: 0 | Serialization Format: cdr
+                   Topic: /ego_racecar/odom | Type: nav_msgs/msg/Odometry | Count: 237208 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 1897638 | Serialization Format: cdr
+                   Topic: /map | Type: nav_msgs/msg/OccupancyGrid | Count: 1 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 2 | Serialization Format: cdr
+                   Topic: /scan | Type: sensor_msgs/msg/LaserScan | Count: 237217 | Serialization Format: cdr
+                   Topic: /opp_racecar/opp_odom | Type: nav_msgs/msg/Odometry | Count: 237217 | Serialization Format: cdr
+                   Topic: /parameter_events | Type: rcl_interfaces/msg/ParameterEvent | Count: 12 | Serialization Format: cdr
+                   Topic: /opp_scan | Type: sensor_msgs/msg/LaserScan | Count: 237217 | Serialization Format: cdr
+                   Topic: /opp_racecar/odom | Type: nav_msgs/msg/Odometry | Count: 237217 | Serialization Format: cdr
+                   Topic: /clicked_point | Type: geometry_msgs/msg/PointStamped | Count: 0 | Serialization Format: cdr
+                   Topic: /opp_drive | Type: ackermann_msgs/msg/AckermannDriveStamped | Count: 47495 | Serialization Format: cdr
+                   Topic: /map_server/transition_event | Type: lifecycle_msgs/msg/TransitionEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /diagnostics | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 0 | Serialization Format: cdr
+                   Topic: /rosout | Type: rcl_interfaces/msg/Log | Count: 50 | Serialization Format: cdr
+                   Topic: /bond | Type: bond/msg/Status | Count: 18996 | Serialization Format: cdr
+                   Topic: /ego_collision | Type: std_msgs/msg/Bool | Count: 94988 | Serialization Format: cdr
+

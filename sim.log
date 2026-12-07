@@ -1,0 +1,60 @@
+[INFO] [launch]: All log files can be found below /home/khan/.ros/log/2026-12-07-18-21-02-357870-ibrahim-pc-41648
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rviz2-1]: process started with pid [41652]
+[INFO] [gym_bridge-2]: process started with pid [41654]
+[INFO] [lifecycle_manager-3]: process started with pid [41656]
+[INFO] [map_server-4]: process started with pid [41658]
+[INFO] [robot_state_publisher-5]: process started with pid [41660]
+[INFO] [robot_state_publisher-6]: process started with pid [41662]
+[rviz2-1] Warning: Ignoring XDG_SESSION_TYPE=wayland on Gnome. Use QT_QPA_PLATFORM=wayland to run on Wayland anyway.
+[robot_state_publisher-6] [INFO] [1796635262.822720254] [opp_robot_state_publisher]: got segment opp_racecar/back_left_wheel
+[robot_state_publisher-6] [INFO] [1796635262.822847542] [opp_robot_state_publisher]: got segment opp_racecar/back_right_wheel
+[robot_state_publisher-6] [INFO] [1796635262.822859202] [opp_robot_state_publisher]: got segment opp_racecar/base_link
+[robot_state_publisher-6] [INFO] [1796635262.822866768] [opp_robot_state_publisher]: got segment opp_racecar/front_left_hinge
+[robot_state_publisher-6] [INFO] [1796635262.822872971] [opp_robot_state_publisher]: got segment opp_racecar/front_left_wheel
+[robot_state_publisher-6] [INFO] [1796635262.822878997] [opp_robot_state_publisher]: got segment opp_racecar/front_right_hinge
+[robot_state_publisher-6] [INFO] [1796635262.822885022] [opp_robot_state_publisher]: got segment opp_racecar/front_right_wheel
+[robot_state_publisher-6] [INFO] [1796635262.822890911] [opp_robot_state_publisher]: got segment opp_racecar/laser_model
+[robot_state_publisher-5] [INFO] [1796635262.880299917] [ego_robot_state_publisher]: got segment ego_racecar/back_left_wheel
+[robot_state_publisher-5] [INFO] [1796635262.880358274] [ego_robot_state_publisher]: got segment ego_racecar/back_right_wheel
+[robot_state_publisher-5] [INFO] [1796635262.880364229] [ego_robot_state_publisher]: got segment ego_racecar/base_link
+[robot_state_publisher-5] [INFO] [1796635262.880368226] [ego_robot_state_publisher]: got segment ego_racecar/front_left_hinge
+[robot_state_publisher-5] [INFO] [1796635262.880371377] [ego_robot_state_publisher]: got segment ego_racecar/front_left_wheel
+[robot_state_publisher-5] [INFO] [1796635262.880374362] [ego_robot_state_publisher]: got segment ego_racecar/front_right_hinge
+[robot_state_publisher-5] [INFO] [1796635262.880377347] [ego_robot_state_publisher]: got segment ego_racecar/front_right_wheel
+[robot_state_publisher-5] [INFO] [1796635262.880380219] [ego_robot_state_publisher]: got segment ego_racecar/laser_model
+[lifecycle_manager-3] [INFO] [1796635262.881405122] [lifecycle_manager_localization]: Creating
+[lifecycle_manager-3] [INFO] [1796635262.882203557] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-3] [INFO] [1796635262.939488975] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-3] [INFO] [1796635262.939531066] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[map_server-4] [INFO] [1796635262.939756211] [map_server]: 
+[map_server-4] 	map_server lifecycle node launched. 
+[map_server-4] 	Waiting on external lifecycle transitions to activate
+[map_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-4] [INFO] [1796635262.939819398] [map_server]: Creating
+[map_server-4] [INFO] [1796635262.939960808] [map_server]: Configuring
+[map_server-4] [INFO] [1796635262.939981535] [map_io]: Loading yaml file: /home/khan/F1Tenth-Repository/src/f1tenth_gym_ros/maps/Catalunya_map.yaml
+[map_server-4] [INFO] [1796635262.940147275] [map_io]: resolution: 0.06016
+[map_server-4] [INFO] [1796635262.940152448] [map_io]: origin[0]: -91.9075
+[map_server-4] [INFO] [1796635262.940155118] [map_io]: origin[1]: -75.7528
+[map_server-4] [INFO] [1796635262.940157775] [map_io]: origin[2]: 0
+[map_server-4] [INFO] [1796635262.940160531] [map_io]: free_thresh: 0.196
+[map_server-4] [INFO] [1796635262.940162995] [map_io]: occupied_thresh: 0.45
+[map_server-4] [INFO] [1796635262.940165822] [map_io]: mode: trinary
+[map_server-4] [INFO] [1796635262.940168629] [map_io]: negate: 0
+[map_server-4] [INFO] [1796635262.940277733] [map_io]: Loading image_file: /home/khan/F1Tenth-Repository/src/f1tenth_gym_ros/maps/Catalunya_map.png
+[map_server-4] [INFO] [1796635263.182538482] [map_io]: Read map /home/khan/F1Tenth-Repository/src/f1tenth_gym_ros/maps/Catalunya_map.png: 2000 X 2000 map @ 0.06016 m/cell
+[lifecycle_manager-3] [INFO] [1796635263.192648742] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[map_server-4] [INFO] [1796635263.193032550] [map_server]: Activating
+[map_server-4] [INFO] [1796635263.195219655] [map_server]: Creating bond (map_server) to lifecycle manager.
+[lifecycle_manager-3] [INFO] [1796635263.298207253] [lifecycle_manager_localization]: Server map_server connected with bond.
+[lifecycle_manager-3] [INFO] [1796635263.298251031] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-3] [INFO] [1796635263.298256299] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[rviz2-1] [INFO] [1796635263.318787383] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-1] [INFO] [1796635263.318831766] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[rviz2-1] [INFO] [1796635263.413237131] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-1] [INFO] [1796635263.801950635] [rviz2]: Trying to create a map of size 2000 x 2000 using 1 swatches
+[rviz2-1] [ERROR] [1796635263.845466394] [rviz2]: Vertex Program:rviz/glsl120/indexed_8bit_image.vert Fragment Program:rviz/glsl120/indexed_8bit_image.frag GLSL link result : 
+[rviz2-1] active samplers with a different type refer to the same texture image unit
+[gym_bridge-2] /home/khan/f1tenth_gym/gym/f110_gym/envs/base_classes.py:95: UserWarning: Chosen integrator is RK4. This is different from previous versions of the gym.
+[gym_bridge-2]   warnings.warn(f"Chosen integrator is RK4. This is different from previous versions of the gym.")

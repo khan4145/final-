@@ -1,0 +1,31 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796635267.197831319] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1796635267.208592200] [rosbag2_storage]: Opened database '/home/khan/F1Tenth-Repository/final_exam/bags/catalunya_2cars_20261207_182050/catalunya_2cars_20261207_182050_0.db3' for READ_WRITE.
+[INFO] [1796635267.218405526] [rosbag2_recorder]: Listening for topics...
+[INFO] [1796635267.218423441] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1796635267.266495514] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1796635267.267511679] [rosbag2_recorder]: Subscribed to topic '/scan'
+[INFO] [1796635267.268821264] [rosbag2_recorder]: Subscribed to topic '/parameter_events'
+[INFO] [1796635267.269253459] [rosbag2_recorder]: Subscribed to topic '/opp_scan'
+[INFO] [1796635267.270137872] [rosbag2_recorder]: Subscribed to topic '/opp_racecar/opp_odom'
+[INFO] [1796635267.270572955] [rosbag2_recorder]: Subscribed to topic '/opp_racecar/odom'
+[INFO] [1796635267.275723069] [rosbag2_recorder]: Subscribed to topic '/map_server/transition_event'
+[INFO] [1796635267.276462332] [rosbag2_recorder]: Subscribed to topic '/clicked_point'
+[INFO] [1796635267.300764177] [rosbag2_recorder]: Subscribed to topic '/opp_drive'
+[INFO] [1796635267.302842254] [rosbag2_recorder]: Subscribed to topic '/rosout'
+[INFO] [1796635267.304203154] [rosbag2_recorder]: Subscribed to topic '/diagnostics'
+[INFO] [1796635267.305431793] [rosbag2_recorder]: Subscribed to topic '/bond'
+[INFO] [1796635267.306280195] [rosbag2_recorder]: Subscribed to topic '/ego_collision'
+[INFO] [1796635267.307083098] [rosbag2_recorder]: Subscribed to topic '/map'
+[INFO] [1796635267.308014844] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1796635267.308637442] [rosbag2_recorder]: Subscribed to topic '/ego_racecar/odom'
+[INFO] [1796635267.309099469] [rosbag2_recorder]: Subscribed to topic '/initialpose'
+[INFO] [1796635267.309517235] [rosbag2_recorder]: Subscribed to topic '/ego_racecar/opp_odom'
+[INFO] [1796635267.309974355] [rosbag2_recorder]: Subscribed to topic '/ego_robot_description'
+[INFO] [1796635267.310385974] [rosbag2_recorder]: Subscribed to topic '/opp_robot_description'
+[INFO] [1796635267.310828925] [rosbag2_recorder]: Subscribed to topic '/events/write_split'
+[INFO] [1796635267.311317646] [rosbag2_recorder]: Subscribed to topic '/goal_pose'
+[INFO] [1796635267.311396983] [rosbag2_recorder]: Recording...
+[INFO] [1796635269.433198568] [rosbag2_recorder]: Subscribed to topic '/drive'
+[INFO] [1796636217.188135266] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1796636217.190194117] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1796636217.190247137] [rosbag2_recorder]: Recording stopped
